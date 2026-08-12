@@ -1,0 +1,6 @@
+*.pem
+.env
+.aws/
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
